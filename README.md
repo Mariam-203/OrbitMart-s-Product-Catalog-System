@@ -1,58 +1,32 @@
-# OrbitMart – Product Catalog Management System
+# OrbitMart – Product Catalog System
 
-A Python project demonstrating product inventory management through fundamental programming concepts, data structures, and Object-Oriented Programming (OOP).
+## Overview
 
-## Project Overview
+OrbitMart is a product catalog management task focused on organizing and analyzing an electronics inventory. The project simulates basic store operations, from displaying products and monitoring stock availability to evaluating inventory value and managing product information.
 
-The project is divided into three tasks:
+## Project Tasks
 
-- **Task 1 – Basic Python:** Product information, user input validation, and stock monitoring.
-- **Task 2 – Data Structures:** Inventory valuation, product filtering, and price sorting using lists, dictionaries, and lambda functions.
-- **Task 3 – OOP:** Product and Electronics classes, inheritance, discount methods, and warranty management.
+- **Task 1 – Product Catalog:** Display available products, validate product IDs, and identify low-stock items.
+- **Task 2 – Inventory Analysis:** Calculate total inventory value, identify products above a specified price, and rank products by price.
+- **Task 3 – Product Management:** Represent electronic products with their prices, quantities, and warranty periods, while supporting discount application.
 
-## Technologies Used
+## Project Context
 
-- Python 3
-- Jupyter Notebook
-- Lists & Dictionaries
-- Lambda Functions
-- Object-Oriented Programming
+The catalog includes:
+- Galaxy Buds
+- SmartWatch S
+- Power Bank 20K
+
+**Total Inventory Value:** $3,224.38
 
 ## Getting Started
 
-1. Clone the repository:
-
-```bash
-git clone <YOUR_REPOSITORY_URL>
-```
-
-2. Open the notebook:
-
-```bash
-jupyter notebook
-```
-
-3. Run the notebook cells sequentially.
-
-Alternatively, open the `.ipynb` file using Google Colab.
-
-**Dependencies:** No external libraries required.
-
-## Key Features
-
-- Product catalog management.
-- Stock availability monitoring.
-- Total inventory value calculation.
-- Product filtering and sorting.
-- Discount calculations.
-- OOP implementation with inheritance and method overriding.
+Open `OrbitMart's Product Catalog System.ipynb` using Jupyter Notebook or Google Colab and execute the tasks sequentially.
 
 ## Author
 
 **[Mariam Helal](https://github.com/Mariam-203)**
 
-GitHub: [@Mariam-203](https://github.com/Mariam-203)
-
 ---
 
-*Developed for educational purposes.*
+*An educational project focused on product catalog and inventory management.*
