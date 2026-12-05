@@ -1,32 +1,56 @@
-# OrbitMart – Product Catalog System
+# OrbitMart – Product Inventory Management System
 
 ## Overview
+OrbitMart is a Python-based product inventory management project that simulates essential operations in an electronics store. The project demonstrates working with product data, inventory calculations, stock monitoring, filtering, sorting, and object-oriented programming.
 
-OrbitMart is a product catalog management task focused on organizing and analyzing an electronics inventory. The project simulates basic store operations, from displaying products and monitoring stock availability to evaluating inventory value and managing product information.
+## My Work
 
-## Project Tasks
+### Task 1 – Product Catalog & Stock Monitoring
+- Created and displayed a product catalog containing Galaxy Buds, SmartWatch S, and Power Bank 20K.
+- Stored product names, prices, and quantities.
+- Implemented product ID input and validation to ensure the entered ID can be converted into an integer.
+- Added stock availability checks to identify products with fewer than 5 units.
 
-- **Task 1 – Product Catalog:** Display available products, validate product IDs, and identify low-stock items.
-- **Task 2 – Inventory Analysis:** Calculate total inventory value, identify products above a specified price, and rank products by price.
-- **Task 3 – Product Management:** Represent electronic products with their prices, quantities, and warranty periods, while supporting discount application.
+### Task 2 – Inventory Analysis
+- Organized product information using a list of dictionaries.
+- Calculated the total inventory value based on product prices and quantities.
+- Displayed the complete product list.
+- Used filtering to identify products priced above $50.
+- Sorted products by price in descending order.
 
-## Project Context
+### Task 3 – Object-Oriented Programming
+- Created a `Product` class to represent products and manage their basic attributes.
+- Implemented an `apply_discount()` method to calculate product discounts.
+- Added a `__str__()` method for readable product representation.
+- Created an `Electronics` subclass inheriting from `Product`.
+- Extended the class with warranty information using inheritance and `super()`.
 
-The catalog includes:
-- Galaxy Buds
-- SmartWatch S
-- Power Bank 20K
+## Products Used
+| Product | Price | Quantity |
+|---|---:|---:|
+| Galaxy Buds | $89.99 | 12 |
+| SmartWatch S | $249.50 | 3 |
+| Power Bank 20K | $34.90 | 40 |
 
-**Total Inventory Value:** $3,224.38
+**Total Inventory Value: $3,224.38**
 
-## Getting Started
+## Concepts & Skills Demonstrated
+- Python Variables and Data Types
+- User Input and Conditional Statements
+- Loops and Lists
+- Dictionaries and List Comprehensions
+- Lambda Functions
+- Filtering and Sorting
+- Classes and Objects
+- Inheritance and Method Overriding
 
-Open `OrbitMart's Product Catalog System.ipynb` using Jupyter Notebook or Google Colab and execute the tasks sequentially.
+## How to Run
+1. Open `OrbitMart's Product Catalog System.ipynb` in Jupyter Notebook or Google Colab.
+2. Execute the notebook cells sequentially.
+3. Follow the input prompt in Task 1 when requested.
 
 ## Author
-
 **[Mariam Helal](https://github.com/Mariam-203)**
 
 ---
-
-*An educational project focused on product catalog and inventory management.*
+*An educational Python project demonstrating inventory management concepts and fundamental programming principles.*
